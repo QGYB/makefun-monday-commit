@@ -16,6 +16,10 @@ This writes `/tmp/monday-out/entry.txt`. Running `node main.ts` with `MAKEFUN_OU
 
 ## Entry
 
-> fix: exempt service accounts from Monday morning's payroll cleanup after prod was fired for not submitting a timesheet
+> fix: run Monday morning's disaster recovery drill in staging after it supplied its own disaster
 
-The generated entry is 118 characters of UTF-8 text with no trailing newline.
+The generated entry is 95 characters of UTF-8 text with no trailing newline.
+
+## Why this line works
+
+The `fix:` prefix and the move to staging read like a real commit after a recovery drill disrupted production. The punchline turns the drill into the cause of the disaster it was meant to rehearse. That reversal gives a plausible Monday morning outage a fresh twist in a single glance.

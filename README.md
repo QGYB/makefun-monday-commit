@@ -14,6 +14,8 @@ MAKEFUN_OUTPUT_DIR=/tmp/monday-out node main.ts
 
 This writes `/tmp/monday-out/entry.txt`. Running `node main.ts` with `MAKEFUN_OUTPUT_DIR` unset writes `/output/entry.txt`.
 
-## Why this line
+## Entry
 
-A scheduled job that trims excess capacity sounds routine on Monday morning. Then the final word reveals that the job saved the most money by shutting down every server.
+> fix: exempt service accounts from Monday morning's payroll cleanup after prod was fired for not submitting a timesheet
+
+The generated entry is 118 characters of UTF-8 text with no trailing newline.
